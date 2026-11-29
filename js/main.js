@@ -577,4 +577,24 @@
     } catch (err) { /* ignore */ }
   }
 
+
+  // Live walkthrough embeds (Pixel Streaming): load the iframe only when the visitor clicks Launch,
+  // or right away if the element has data-autoload.
+  document.querySelectorAll("[data-live-embed]").forEach(function (box) {
+    function launch() {
+      if (box.classList.contains("is-live")) return;
+      var f = document.createElement("iframe");
+      f.src = box.getAttribute("data-src");
+      f.title = box.getAttribute("data-title") || "Live walkthrough";
+      f.allow = "autoplay; fullscreen; gamepad; xr-spatial-tracking; clipboard-write";
+      f.setAttribute("allowfullscreen", "");
+      box.appendChild(f);
+      box.classList.add("is-live");
+      try { if (window.gtag) window.gtag("event", "live_walkthrough_launch", { src: f.src }); } catch (e) {}
+    }
+    var btn = box.querySelector(".live-embed__launch");
+    if (btn) btn.addEventListener("click", launch);
+    if (box.hasAttribute("data-autoload")) launch();
+  });
+
 })();

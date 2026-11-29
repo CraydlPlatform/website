@@ -1,0 +1,88 @@
+# CRAYDL
+
+> CRAYDL is an architectural design and Virtual Design and Construction (VDC) studio in Scottsdale, Arizona, founded in 2021 by Adam Katz. CRAYDL builds custom homes, remodels, casitas and additions virtually first, in an architecturally accurate 3D model, so design conflicts and mistakes are found on a screen instead of on the job site. It serves luxury home builders, homeowners, developers, architects, interior designers and owner's representatives, primarily in Arizona and Nevada.
+
+Key facts:
+
+- Services: drive-through 3D visualization and VR, clash detection, construction drawings out of the model with engineering coordination, LiDAR existing-conditions capture guaranteed within 1/4 inch (Leica BLK360 G2 and Faro Orbis scanners), interior design documents and schedules, and a free ERP (budgeting, proposals, scheduling, project accounting, purchase orders, AR/AP) integrated with Nickel Payments, Google Workspace and QuickBooks Online.
+- Pricing: typically $2 to $12 per square foot under roof, depending on scope.
+- Value: CRAYDL typically delivers a minimum 400% return on investment by preventing rework before construction begins.
+- Timeline: a new home from feasibility through approvals typically takes 6 to 16 months; remodel phases are tailored to scope.
+- Licensure: CRAYDL is not a licensed architect or engineer. It collaborates with licensed architectural partners where a stamp is required and coordinates licensed third-party engineers.
+- Contact: 23350 N Pima Road, Scottsdale, AZ 85255 · 480-716-5884 · info@craydl.com · Book a consultation: https://api.leadconnectorhq.com/widget/booking/LAbd5bA0XCLXKkogNnar
+
+## Main pages
+
+- [Home](https://www.craydl.com/): Overview, live drivable Coltvet walkthrough, project highlight videos and client testimonials.
+- [Services](https://www.craydl.com/services.html): The six CRAYDL services in detail, who CRAYDL serves, and the full FAQ (cost, timeline, permits, ROI, licensure).
+- [About us](https://www.craydl.com/about.html): The CRAYDL team and story.
+- [Contact](https://www.craydl.com/contact.html): Schedule a meeting, phone and email.
+
+## Projects
+
+- [All projects](https://www.craydl.com/projects/index.html): Project list plus 360-degree VR tours of new homes, remodels, casitas and additions.
+- [Coltvet](https://www.craydl.com/projects/coltvet.html): Live, drivable model in the browser (Pixel Streaming).
+- [Mockingbird](https://www.craydl.com/projects/mockingbird.html): Luxury estate where building virtually first prevented over $500,000 in carrying costs and rework.
+- [Classon](https://www.craydl.com/projects/classon.html): Luxury remodel where the virtual model caught 114 critical design changes and prevented $168,000 in rework.
+
+## Case studies
+
+- [The $500K "Virtual First" Save: Mockingbird Estate](https://www.craydl.com/case-studies/mockingbird-estate.html): How VDC prevented over $500,000 in carrying costs, structural rework and coordination failures on a luxury estate.
+- [The $168,000 Insurance Policy](https://www.craydl.com/case-studies/168000-insurance-policy.html): 114 critical design changes caught on a luxury remodel; $168,000 in rework prevented for an $18,000 investment.
+- [When the Sales Process Fails to Showcase Experience](https://www.craydl.com/case-studies/sales-process-experience.html): A 35-year-old remodeling firm used a virtual-first on-ramp to book $2.9M with an 80% win ratio.
+
+## Who CRAYDL serves
+
+- [Builders](https://www.craydl.com/builders.html): Eliminate field busts and protect margins.
+- [Homeowners](https://www.craydl.com/homeowners.html): See the home in VR and lock in the budget before breaking ground.
+- [Developers](https://www.craydl.com/developers.html): One visual model of all architecture, design and construction information.
+- [Architects](https://www.craydl.com/architects.html): Preserve design intent without technical compromises.
+- [Interior designers](https://www.craydl.com/interior-designers.html): Furniture and finishes in accurate 3D context, plus construction documents.
+- [Owner's representatives](https://www.craydl.com/owners-rep.html): Keep distributed stakeholders aligned around one coordinated model.
+
+## Articles
+
+- [Just Push the Wall Back Two Feet? Why Change Orders Happen in Design-Build](https://www.craydl.com/articles/posts/change-orders-in-design-build.html): A change order isn’t a hidden fee. It’s the bridge between expectation and reality—and here’s what three common job-site surprises actually cost.
+- [Why “Get Three Quotes” Is a Terrible Idea](https://www.craydl.com/articles/posts/why-getting-three-quotes-is-a-terrible-idea.html): Getting three contractor quotes is conventional wisdom—and a terrible idea. Here’s why the lowest bid costs more, and how to hire a real partner instead.
+- [The Luxury Home, Built in a Model First](https://www.craydl.com/articles/posts/luxury-custom-homes-built-in-a-model-first.html): Virtual Design and Construction (VDC) helps luxury builders and custom homeowners coordinate a clash-free model and protect budgets before groundbreaking.
+- [The Simple Way Builders Are Speeding Up Home Design Projects](https://www.craydl.com/articles/posts/builders-speeding-up-home-design-projects.html): We get this question all the time at CRAYDL: "Does using new design technology slow things down?" It's a fair concern. After all, the last thing any builder or homeowner wants is another tool that complicates the…
+- [5 Must Ask Questions for Homeowners When Interviewing a Builder](https://www.craydl.com/articles/posts/builder-interview-questions-luxury-home-remodel.html): When you're planning a luxury custom home or a high-end remodel, choosing the right builder is one of the biggest decisions you'll make. Which is why it's important to find a true partner who understands your vision,…
+- [What's Happening with Custom Luxury Homes & AI](https://www.craydl.com/articles/posts/custom-luxury-homes-ai.html): Building custom luxury homes is complex. With intricate details, sky-high client expectations, and a relentless pursuit of perfection,…
+- [California Wildfires Impact on Real Estate in Arizona and Nevada](https://www.craydl.com/articles/posts/california-wildfires-impact-arizona-nevada-real-estate.html): The latest wave of wildfires in Los Angeles has displaced thousands of residents, leaving a trail of destruction that goes beyond charred…
+- [How to Choose the Right Builder for Your Custom Home](https://www.craydl.com/articles/posts/choose-right-builder-custom-home.html): Cost Plus, Fixed Price, or Acting as an Owner-Builder? A Comprehensive Look at Risks and Rewards Building a custom home is one of the…
+- [The Art and Science of Design-Build](https://www.craydl.com/articles/posts/bim-vdc-custom-home-design-build.html): In the world of custom residential construction, the process of transforming a vision into reality is complex. It requires a careful…
+- [The Benefits of Accessory Dwelling Units (ADUs)](https://www.craydl.com/articles/posts/benefits-accessory-dwelling-units-adus.html): What's the play? Accessory Dwelling Units (ADUs) are rapidly gaining popularity across the country as versatile, impactful solutions to…
+- [The Largest Homebuilder You've Never Heard Of](https://www.craydl.com/articles/posts/the-largest-homebuilder-youve-never-heard-of.html): When I heard that Sekisui House—a legendary Japanese homebuilder—was stepping into the U.S. homebuilding scene like a well-dressed guest…
+- [Embracing Change in Architecture and Construction for Sustainability and Relevance](https://www.craydl.com/articles/posts/embracing-change-architecture-construction.html): In every industry, you'll find them: people who are comfortable doing things the way they've always been done. They wear their traditions…
+- [BIM vs Traditional Methods in Construction](https://www.craydl.com/articles/posts/bim-vs-traditional-methods.html): BIM (short for building information modeling) has become a buzzword, often thrown around with little understanding of its full potential….
+- [How BI and BIM Help Custom Builders Improve Efficiency and Profit](https://www.craydl.com/articles/posts/bi-bim-for-custom-home-builders.html): Small custom home builders can now accelerate their business intelligence by integrating it with Building Information Modeling data.
+- [Outcomes in Home Design and Construction with BIM in Residential Construction](https://www.craydl.com/articles/posts/bim-in-residential-construction-outcomes.html): When it comes to designing, building, or remodeling a home, "hope for the best & plan for the worst" is not just a mantra; it's a necessity.
+- [Designing and Building Custom Hillside Homes in Phoenix and Beyond](https://www.craydl.com/articles/posts/designing-building-custom-hillside-homes.html): Interview by Nicholas Tsontakis of DwellBoldy with Adam Katz of Craydl Designing and building a custom hillside home can be a challenging…
+- [BIM in Interior Design Implementation](https://www.craydl.com/articles/posts/bim-in-interior-design-implementation.html): This approach allows you to spend less time drafting and more time refining the design to meet your clients' needs.
+- [The Future of Connected Construction and Smart Building Technology](https://www.craydl.com/articles/posts/future-of-connected-construction.html): Imagine a construction site transformed by continuous data collection and real-time improvement.
+- [“All Swedish No Finish”. Why Custom Home Projects Stall Before the Finish Line](https://www.craydl.com/articles/posts/why-custom-home-projects-stall.html): The phrase "All Swedish, No Finish" aptly describes many custom home projects—a veritable graveyard of unfulfilled dreams.
+- [Drafting Chaos and the Cost to Architecture Firms](https://www.craydl.com/articles/posts/drafting-chaos-architecture-firms.html): Many architecture and interior design firms struggle to develop top-tier talent due to the uninspiring nature of entry-level tasks.
+- [Why Home Feasibility Matters Before You Renovate](https://www.craydl.com/articles/posts/home-renovation-feasibility.html): Building this team with the expectation of obtaining data-backed answers is crucial.
+- [A Programmatic Approach for Your Major Remodel or New Home Build](https://www.craydl.com/articles/posts/programmatic-approach-home-construction.html): When taking on a major home remodel or new construction, the complexity can be overwhelming, but it doesn't have to be.
+- [Programmatic Home Construction | How a Good Program Ensures the Best Outcome](https://www.craydl.com/articles/posts/programmatic-home-construction-good-program.html): When it comes to home construction, many people assume that hiring a builder is sufficient to ensure a smooth and successful project…
+- [Intelligent Home Construction and the Role of BIM](https://www.craydl.com/articles/posts/intelligent-home-construction-bim.html): Two Couples, Two Outcomes: The Secret to Successful Custom Home Building
+- [What Craydl Brings to the Table for Architects](https://www.craydl.com/articles/posts/craydl-bim-services-for-architects.html): Based in Scottsdale, Arizona, with a nationwide reach, Craydl offers a range of technology-based solutions and services tailored for…
+- [Super BIM: Navigating the Shadows of Construction Overcharges with Cutting-Edge Tech](https://www.craydl.com/articles/posts/super-bim-scan-to-bim-construction-audit-arizona.html): Welcome to a journey into the darker realms of construction where numbers can be as towering as the structures they're meant to build. Today, we're diving into a curious case from sunny Arizona, where a seemingly…
+- [Architecture vs Interior Design and Why Collaboration Matters](https://www.craydl.com/articles/posts/architecture-vs-interior-design-home-design.html): On the same day, I had two conversations, one with an architect (let's call him Zach) and another one with an interior designer (we'll call her Deanne) about the very same project. What unfolded was a classic example…
+- [The Cornerstone of Custom Home Building and Remodeling: Information Management](https://www.craydl.com/articles/posts/cornerstone-home-building-remodeling-information-management.html): In the world of custom home building and remodeling, the foundation isn’t just made of concrete and steel - it’s built on the robust management of information. For homeowners embarking on the journey of constructing…
+- [As-Built Conditions in Custom Home Building: What Are They, Why Are They Important, and What's the Best Way to Address Them?](https://www.craydl.com/articles/posts/as-built-conditions-in-custom-home-building.html): Gathering as-built conditions has historically meant that an architect or draftsperson would come to your home and take measurements and notes, normally on paper, so that they may go back to their office and begin…
+- [What is BIM and Why Should Custom Home Builders and High-End Remodeling Companies Use It?](https://www.craydl.com/articles/posts/what-is-bim.html): BIM stands for Building Information Model. You can think of it (when done right) as a singular version of the truth, containing all facts, data and objects and components that go in to the execution of a…
+- [Walk Through Your Home Plan: 3D Visualization in Construction](https://www.craydl.com/articles/posts/walk-through-your-home-plan-3d-visualization-in-construction.html): Welcome to the Craydl blog, where we dive into the world of construction technology! Today, we're exploring 3D visualization and how it's revolutionizing the building process.
+- [Transforming Construction Projects: A Homeowner's Guide to Scan-to-BIM](https://www.craydl.com/articles/posts/transforming-construction-projects-a-homeowner-s-guide-to-scan-to-bim.html): If you're embarking on a custom home build or remodeling project, you might have heard about Scan-to-BIM or seen 3D laser scanners in action on construction sites. But what does it mean for homeowners? This blog…
+- [Revit: Revolutionizing Home Building](https://www.craydl.com/articles/posts/revit-revolutionizing-home-building.html): Welcome to Fun Fact Friday, where we dive into the world of Revit. Curious about Revit? Join us as we uncover its secrets together!
+- [Phil Orstrom: Transforming Pre-construction Operations with Craydl](https://www.craydl.com/articles/posts/phil-orstrom-transforming-preconstruction-operations-with-craydl.html): In the bustling world of construction, where every project demands precision and efficiency, Craydl has emerged as a beacon of innovation—redefining pre-construction processes for general contractors worldwide.…
+- [Fun Fact Friday: The Magic of LIDAR Cameras in Home Construction!](https://www.craydl.com/articles/posts/fun-fact-friday-the-magic-of-lidar-cameras-in-home-construction.html): Welcome to Fun Fact Friday, where we're looking at LIDAR cameras. You might be thinking, "Li-what?" But don't worry! By the end of this article, you'll be as excited about this camera, especially in the realm of…
+- [Pre-Construction Budget Calculator Tool: A Builder's Best Friend](https://www.craydl.com/articles/posts/pre-construction-budget-calculator-tool-a-builder-s-best-friend.html): We're here to introduce you to the Craydl’s construction estimating budget calculator – a tool that stands in its own league and caters specifically to the preconstruction needs of builders, contractors, remodelers,…
+- [Craydl Joins Industry Innovators at TecHome Builder Summit 2023](https://www.craydl.com/articles/posts/craydl-at-techomebuilder-summit-2023.html): Craydl will attend the TecHome Builder Summit for the first time. This year the summit will be held in Phoenix, Arizona from November 6-8, 2023.
+- [Revolutionizing Preconstruction: The Visionary Founder of Craydl](https://www.craydl.com/articles/posts/revolutionizing-preconstruction-the-visionary-founder-of-craydl.html): In the world of homebuilding and remodeling, preconstruction processes and profitability often weigh heavily on professionals. Adam Katz, the driving force behind Craydl, has transformed the industry with his…
+
+## Optional
+
+- [Education](https://www.craydl.com/education.html): Latest articles, recommended reading and podcast appearances.
+- [Questions to ask your builder](https://www.craydl.com/questions-to-ask-your-builder.html): Checklist for interviewing a custom home builder.
+- [Privacy policy](https://www.craydl.com/privacy-policy.html)

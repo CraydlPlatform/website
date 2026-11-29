@@ -2565,3 +2565,110 @@ html.persona-open { overflow: hidden; }
 }
 @keyframes persona-fade { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .persona-overlay { animation: none; } }
+
+/* ===== Site-map reorganization (Nov 2026) ===== */
+
+/* Home hero: headlines above the live walkthrough */
+.hero--home .hero-home__intro { max-width: 48rem; margin: 0 auto var(--space-lg); }
+.hero--home h1 { margin-left: auto; margin-right: auto; }
+.hero-home__lines { font-size: 1.2rem; font-weight: 500; line-height: 1.6; margin: 0 auto; max-width: 56rem; color: var(--color-text-on-dark); }
+.hero-home__ctas { justify-content: center; margin-top: var(--space-lg); }
+
+/* Live walkthrough embed (Pixel Streaming) */
+.live-embed {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line-silt);
+  background: radial-gradient(ellipse at center, var(--color-surface-elevated) 0%, #1f2123 100%);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+.live-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.live-embed__poster {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: var(--space-md);
+}
+.live-embed__eyebrow { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-silt); margin: 0 0 var(--space-xs); }
+.live-embed__eyebrow::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: #e5484d; margin-right: 0.5em; vertical-align: 0.05em; }
+.live-embed__title { margin: 0 0 var(--space-sm); font-size: clamp(1.3rem, 3vw, 2rem); }
+.live-embed__text { margin: 0 0 var(--space-md); max-width: 40ch; color: var(--color-text-muted); }
+.live-embed__alt { margin: var(--space-sm) 0 0; font-size: 0.9rem; }
+.live-embed.is-live .live-embed__poster { display: none; }
+@media (max-width: 600px) {
+  .live-embed { aspect-ratio: 4 / 5; }
+}
+
+/* Service detail blocks (services.html) */
+.service-block__lead { font-size: 1.1rem; }
+.service-block__why { border-left: 3px solid var(--color-bronze); padding: var(--space-xs) 0 var(--space-xs) var(--space-md); margin: var(--space-md) 0; }
+.service-block ul { columns: 2 16rem; column-gap: var(--space-lg); }
+.service-block ul li { break-inside: avoid; margin-bottom: 0.35em; }
+
+/* Placeholder notes for content still to come */
+.content-placeholder {
+  border: 1px dashed var(--color-bronze);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  background: var(--mist-alabaster);
+  color: var(--color-text-muted);
+}
+.content-placeholder strong { color: var(--color-text-on-dark); }
+
+/* Project cards */
+.project-card__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: calc(var(--radius) - 2px); margin-bottom: var(--space-sm); background: var(--color-surface-elevated); display: block; }
+.project-card__img--empty { display: flex; align-items: center; justify-content: center; font-size: 0.85rem; color: var(--color-text-muted); border: 1px dashed var(--line-silt); }
+.project-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--space-md); }
+.project-gallery img, .project-gallery video { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+
+/* Seven-item site-map menu: tighter spacing on desktop */
+@media (min-width: 769px) {
+  .nav-main { gap: var(--space-md); }
+}
+.hero--home .cta-group.hero-home__ctas { flex-direction: row; flex-wrap: wrap; justify-content: center; max-width: none; margin: var(--space-lg) auto 0; }
+.hero--home .cta-group.hero-home__ctas .btn { width: auto; }
+@media (max-width: 600px) {
+  .hero--home .cta-group.hero-home__ctas { flex-direction: column; max-width: 28rem; }
+  .hero--home .cta-group.hero-home__ctas .btn { width: 100%; }
+}
+
+/* Recommended reading (education.html) */
+.book-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--space-lg); }
+.book-card { display: flex; flex-direction: column; color: var(--color-text-on-dark); text-decoration: none; }
+.book-card:hover { text-decoration: none; }
+.book-card__cover { width: auto; max-width: 100%; height: 240px; align-self: flex-start; object-fit: contain; border-radius: 4px; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); margin-bottom: var(--space-sm); transition: transform 0.2s ease; }
+.book-card:hover .book-card__cover, .book-card:focus-visible .book-card__cover { transform: translateY(-4px); }
+.book-card__title { font-weight: 700; line-height: 1.3; }
+.book-card__author { font-size: 0.9rem; color: var(--color-text-muted); }
+/* Square podcast art shown whole inside a 16:9 media thumbnail */
+.media-card__img--square { aspect-ratio: 16 / 9; object-fit: contain; background: #f2f2f2; }
+
+/* Home: project highlight videos */
+.highlight-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-lg); }
+.highlight-video { margin: 0; }
+.highlight-video video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: var(--radius); background: #111; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25); }
+.highlight-video figcaption { margin-top: var(--space-sm); text-align: center; font-weight: 600; }
+
+/* Highlight video on project pages */
+.project-section-title { margin: var(--space-xl) 0 var(--space-md); }
+.project-highlight { max-width: 1100px; margin: 0 auto; }
+.hero-home__lines p { margin: 0 0 0.75em; text-align: center; }
+.hero-home__lines p:last-child { margin-bottom: 0; }
+.hero--home .hero-home__intro { max-width: 60rem; }
+.hero-home__lines p { text-wrap: balance; }
+.hero--home h1 { max-width: min(56rem, 100%); text-wrap: balance; }
+
+/* About page: long-form CRAYDL story (#our-why) */
+.story { max-width: 70ch; margin-inline: auto; }
+.story__header { margin-bottom: var(--space-md); }
+.story__header h2 { margin-bottom: 0.4em; }
+.story__dek { font-size: 1.15rem; font-style: italic; color: var(--color-text-muted); }
+.story h3 { margin: 2em 0 0.6em; }
+.story__list { margin: 0 0 1.25em; padding-left: 1.25rem; }
+.story__list li { margin-bottom: 0.5em; }
+.story__callout { border-left: 3px solid var(--color-bronze); padding-left: var(--space-sm); font-weight: 600; }
+.story__signoff { font-style: italic; margin-top: 1.5em; }

@@ -1,5 +1,29 @@
 [
   {
+    "slug": "change-orders-in-design-build",
+    "title": "Just Push the Wall Back Two Feet? Why Change Orders Happen in Design-Build",
+    "date": "2026-11-29",
+    "excerpt": "A change order isn\u2019t a hidden fee. It\u2019s the bridge between expectation and reality\u2014and here\u2019s what three common job-site surprises actually cost.",
+    "image": "/assets/case-studies/classon-floor-plan-2.jpg",
+    "origin": "personal"
+  },
+  {
+    "slug": "why-getting-three-quotes-is-a-terrible-idea",
+    "title": "Why \u201cGet Three Quotes\u201d Is a Terrible Idea",
+    "date": "2026-11-29",
+    "excerpt": "Getting three contractor quotes is conventional wisdom\u2014and a terrible idea. Here\u2019s why the lowest bid costs more, and how to hire a real partner instead.",
+    "image": "/assets/case-studies/sales-process-consultation.jpg",
+    "origin": "personal"
+  },
+  {
+    "slug": "luxury-custom-homes-built-in-a-model-first",
+    "title": "The Luxury Home, Built in a Model First",
+    "date": "2026-11-29",
+    "excerpt": "Virtual Design and Construction (VDC) helps luxury builders and custom homeowners coordinate a clash-free model and protect budgets before groundbreaking.",
+    "image": "/assets/hero-mockingbird-entrance.png",
+    "origin": "personal"
+  },
+  {
     "slug": "builders-speeding-up-home-design-projects",
     "title": "The Simple Way Builders Are Speeding Up Home Design Projects",
     "date": "2025-11-12",
@@ -276,7 +300,7 @@
     "title": "Revolutionizing Preconstruction: The Visionary Founder of Craydl",
     "date": "2023-08-01",
     "excerpt": "In the world of homebuilding and remodeling, preconstruction processes and profitability often weigh heavily on professionals. Adam Katz, the driving force behind Craydl, has transformed the industry with his\u2026",
-    "image": "/assets/team/adam-katz.png",
+    "image": "/assets/team/adam-katz.jpg",
     "origin": "personal"
   }
 ]
