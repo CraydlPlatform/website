@@ -2672,3 +2672,9 @@ html.persona-open { overflow: hidden; }
 .story__list li { margin-bottom: 0.5em; }
 .story__callout { border-left: 3px solid var(--color-bronze); padding-left: var(--space-sm); font-weight: 600; }
 .story__signoff { font-style: italic; margin-top: 1.5em; }
+
+/* Services: links to redacted work samples */
+.service-samples { font-size: 0.95rem; }
+.service-samples a, .samples-list a { text-decoration: underline; }
+.samples-list { margin: 0; padding-left: 1.1rem; }
+.samples-list li { margin-bottom: 0.4em; }
