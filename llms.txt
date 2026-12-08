@@ -1,6 +1,6 @@
 # CRAYDL
 
-> CRAYDL is an architectural design and Virtual Design and Construction (VDC) studio in Scottsdale, Arizona, founded in 2021 by Adam Katz. CRAYDL builds custom homes, remodels, casitas and additions virtually first, in an architecturally accurate 3D model, so design conflicts and mistakes are found on a screen instead of on the job site. It serves luxury home builders, homeowners, developers, architects, interior designers and owner's representatives, primarily in Arizona and Nevada.
+> CRAYDL is a building design and Virtual Design and Construction (VDC) studio in Scottsdale, Arizona, founded in 2021 by Adam Katz. CRAYDL builds custom homes, remodels, casitas and additions virtually first, in an dimensionally accurate 3D model, so design conflicts and mistakes are found on a screen instead of on the job site. It serves luxury home builders, homeowners, developers, architects, interior designers and owner's representatives, primarily in Arizona and Nevada.
 
 Key facts:
 
@@ -8,7 +8,7 @@ Key facts:
 - Pricing: typically $2 to $12 per square foot under roof, depending on scope.
 - Value: CRAYDL typically delivers a minimum 400% return on investment by preventing rework before construction begins.
 - Timeline: a new home from feasibility through approvals typically takes 6 to 16 months; remodel phases are tailored to scope.
-- Licensure: CRAYDL is not a licensed architect or engineer. It collaborates with licensed architectural partners where a stamp is required and coordinates licensed third-party engineers.
+- Licensure: CRAYDL is not a licensed architect or engineer. It provides building design services and partners with licensed architects where a stamp is required and coordinates licensed third-party engineers.
 - Contact: 23350 N Pima Road, Scottsdale, AZ 85255 · 480-716-5884 · info@craydl.com · Book a consultation: https://api.leadconnectorhq.com/widget/booking/LAbd5bA0XCLXKkogNnar
 
 ## Main pages

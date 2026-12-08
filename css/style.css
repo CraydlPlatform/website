@@ -2678,3 +2678,16 @@ html.persona-open { overflow: hidden; }
 .service-samples a, .samples-list a { text-decoration: underline; }
 .samples-list { margin: 0; padding-left: 1.1rem; }
 .samples-list li { margin-bottom: 0.4em; }
+
+/* Services "See the deliverables": cards are dark, so text and links go white */
+#samples .card :is(h3, p, li),
+#samples .card a:not(.btn) {
+  color: #fff;
+}
+#samples .card a:not(.btn) {
+  text-decoration-color: rgba(255, 255, 255, 0.45);
+}
+#samples .card a:not(.btn):hover {
+  color: var(--color-bronze);
+  text-decoration-color: var(--color-bronze);
+}
