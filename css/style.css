@@ -2680,6 +2680,9 @@ html.persona-open { overflow: hidden; }
 .samples-list li { margin-bottom: 0.4em; }
 
 /* Services "See the deliverables": cards are dark, so text and links go white */
+#samples .card {
+  background: var(--color-surface-elevated);
+}
 #samples .card :is(h3, p, li),
 #samples .card a:not(.btn) {
   color: #fff;
