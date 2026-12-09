@@ -18,3 +18,6 @@ infra/.terraform.lock.hcl
 **/*.mov
 **/*.webm
 **/*.avi
+
+# Build output (Lambda zips)
+infra/.build/

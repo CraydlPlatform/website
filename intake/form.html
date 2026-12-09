@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book Your Consultation | CRAYDL</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<!-- Lead form copied from trycraydl.com (snapshot 2026-12-07) and adapted for craydl.com.
+     This page is meant to be framed by /book-now.html, which supplies the site header, footer and conversions. -->
+<link rel="preload" href="assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=2026120802">
+<style>
+  /* framed: no page chrome, no sticky bar, tight top spacing */
+  html, body { background: #fff; }
+  .apply { padding-top: 8px; padding-bottom: 24px; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+<script>
+/* TEST MODE: ON everywhere except craydl.com / www.craydl.com, and on craydl.com with ?test=1 (kept for the session).
+   In test mode nothing is sent to GoHighLevel unless the test drawer's "Send to GHL as TEST" toggle is on. */
+(function () {
+  var host = location.hostname, prod = /^(www\.)?craydl\.com$/.test(host), local = /^(localhost|127\.0\.0\.1)$/.test(host), t = false;
+  var q = location.search;
+  try { if (window.parent !== window) q = q || window.parent.location.search; } catch (e) { /* cross-origin parent */ }
+  try {
+    if (/[?&]test=1(&|$)/.test(q)) sessionStorage.setItem('craydl_test', '1');
+    t = prod ? sessionStorage.getItem('craydl_test') === '1' : !(local && sessionStorage.getItem('craydl_qa_live') === '1');
+  } catch (e) { t = !prod || /[?&]test=1(&|$)/.test(q); }
+  window.CRAYDL_TEST = t;
+  if (t) {
+    window.__craydlTestLog = [];
+    window.fbq = function () { window.__craydlTestLog.push({ type: 'pixel-blocked', args: Array.prototype.slice.call(arguments, 0, 2) }); };
+  }
+})();
+/* Google Drive uploads: the AWS Lambda URL that hands out Drive upload sessions. Empty = the upload screen shows the
+   "paste a Drive or Dropbox link" field instead. */
+window.CRAYDL_UPLOAD_API = '';
+</script>
+<script src="script.js?v=2026120802" defer></script>
+</head>
+<body id="top" data-variant="craydl-com">
+<main id="main">
+  <section class="section section--white apply js-apply" aria-label="Book your pre-construction consultation">
+    <div class="container">
+      <div class="apply__grid">
+        <div class="panel js-app cf-panel" id="apply" data-state="form" data-webhook="https://services.leadconnectorhq.com/hooks/IvPNWqMDsuaSCuW6msuV/webhook-trigger/affa3f9e-9c36-4b91-9a4f-0622d3672439">
+          <p class="visually-hidden js-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+          <div class="app__top cf__top">
+            <div class="app__row">
+              <button class="app__back" type="button" data-action="back" hidden><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button>
+              <p class="app__count" data-count></p>
+            </div>
+            <div class="app__bar" aria-hidden="true"><span class="app__fill" data-fill></span></div>
+          </div>
+
+          <div class="cf" data-flow>
+            <noscript><p class="cf__noscript">To book, call Adam directly at <a href="tel:+14807720458">480-772-0458</a> or email <a href="mailto:marketing@craydl.com">marketing@craydl.com</a>.</p></noscript>
+          </div>
+
+          <div class="state state--calendar" id="state-calendar" data-view="calendar" hidden>
+            <p class="formstep__legend"><span class="formstep__count">Final step</span><span class="formstep__title" id="calendar-title" data-title="calendar" tabindex="-1">Choose a time for your consultation</span></p>
+            <div class="calendar" id="calendar" data-calendar></div>
+            <div class="cf__notready" data-notready></div>
+          </div>
+
+          <div class="state state--software" id="state-software" data-view="software" hidden></div>
+
+          <div class="state state--booked" id="state-booked" data-view="booked" hidden>
+            <svg class="booked__mark" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14.5 24.5l6.5 6.5 13-14" fill="none" stroke="#A8937A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p class="booked__title" id="booked-title" data-title="booked" tabindex="-1">You're Booked.</p>
+            <p class="booked__lede">Watch this before your call, it is 4 minutes and it will make your consultation significantly more valuable.</p>
+            <div class="post-slot" data-post-slot><div class="vsl__frame vsl__frame--post">
+              <div id="vidalytics_embed_ylzf0eQ7NbxmgJGM" class="vsl__embed" data-vidalytics-base="https://fast.vidalytics.com/embeds/hJcnZkYn/ylzf0eQ7NbxmgJGM/" role="region" aria-label="CRAYDL video: before your consultation"></div>
+              <script type="application/json" class="vidalytics-ref">{"embed":"vidalytics_embed_ylzf0eQ7NbxmgJGM","base":"https://fast.vidalytics.com/embeds/hJcnZkYn/ylzf0eQ7NbxmgJGM/"}</script>
+            </div></div>
+            <div class="cf__booked" data-booked-extra></div>
+            <p class="booked__fine">Check your email for the calendar invite and what to prepare.</p>
+            <ol class="booked__next" role="list">
+              <li class="booked__step"><strong>Add it to your calendar.</strong> Open the calendar invite we just sent and tap Add so it's on your phone's calendar right now.</li>
+            </ol>
+            <figure class="booked__quote"><blockquote><p>&ldquo;CRAYDL was outstanding to work with in designing our client's custom home. Adam and his team were hands-on throughout the build. Their responsiveness and attention to detail made the entire process smooth and highly successful. Highly recommend.&rdquo;</p></blockquote><figcaption><strong>Cally Hamman</strong>, Custom Home Builder, Sedona, AZ. <span class="booked__disc">Results are project-specific and non-guaranteed.</span></figcaption></figure>
+            <p class="booked__close">Do the calendar steps now, reply to the text we just sent you, and bring your toughest questions to the call.</p>
+          </div>
+
+          <div class="panel__call">
+            <p class="panel__call-text"><span class="pc-default">Rather talk it through first? Call Adam directly.</span><span class="pc-booked">Questions before your call? Call Adam directly.</span></p>
+            <a class="btn btn--call btn--block" href="tel:+14807720458" target="_top" aria-label="Talk to our founder now: call Founder Adam Katz at 480-772-0458">
+              <svg class="btn__phone" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+              <span class="btn__stack"><span class="btn__main">Talk To Our Founder Now</span><span class="btn__meta">Founder Adam Katz &middot; 480-772-0458</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
