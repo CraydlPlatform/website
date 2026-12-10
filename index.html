@@ -176,16 +176,11 @@
           </div>
         </div>
 
-        <!-- Live walkthrough (Pixel Streaming). Autoloads on page load (data-autoload); remove that attribute to switch back to click-to-launch.
-             -->
-        <div class="live-embed" data-live-embed data-autoload data-src="https://coltvet-live.craydl.com/?AutoConnect=true&amp;AutoPlayVideo=true&amp;StartVideoMuted=true" data-title="Coltvet live walkthrough">
-          <div class="live-embed__poster">
-            <p class="live-embed__eyebrow">Live &middot; Coltvet</p>
-            <h2 class="live-embed__title">Drive through a CRAYDL model right now</h2>
-            <p class="live-embed__text">Open the doors, turn on the lights, change the time of day. Use your keyboard, mouse, touch screen or an Xbox controller.</p>
-            <button type="button" class="btn btn-primary live-embed__launch">Launch live walkthrough</button>
-            <p class="live-embed__alt"><a href="https://coltvet-live.craydl.com/" target="_blank" rel="noopener noreferrer">Open full screen in a new tab</a></p>
-          </div>
+        <!-- Hero video (replaced the Coltvet Pixel Streaming embed 2026-12-10). Served from R2, H.264 portrait 1080x1920. -->
+        <div class="hero-video">
+          <video autoplay muted loop playsinline controls preload="metadata" aria-label="CRAYDL video">
+            <source src="https://pub-bc5bb2b7e1b547788ec5def65ace864a.r2.dev/videos/craydl-2026-11.mp4" type="video/mp4">
+          </video>
         </div>
 
         <div class="cta-group hero-home__ctas">
@@ -213,11 +208,11 @@
               playsinline
               controls
               preload="metadata"
-              aria-label="CRAYDL video walkthrough">
-              <source src="https://pub-bc5bb2b7e1b547788ec5def65ace864a.r2.dev/videos/craydl-2026-11.mp4" type="video/mp4">
+              aria-label="CRAYDL mock interior walkthrough">
+              <source src="https://pub-bc5bb2b7e1b547788ec5def65ace864a.r2.dev/videos/craydl-mock-walkthrough.mp4" type="video/mp4">
             </video>
           </div>
-          <figcaption class="home-video__caption">CRAYDL walkthrough</figcaption>
+          <figcaption class="home-video__caption">CRAYDL mock walkthrough &mdash; <a href="https://www.youtube.com/watch?v=WiCbgxx2A2k" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></figcaption>
         </figure>
       </div>
     </section>
