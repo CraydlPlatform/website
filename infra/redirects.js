@@ -12,7 +12,7 @@ var R = {
   '/who-we-serve': '/',
   '/why-craydl': '/',
   '/project-samples': '/#new-home-tours',
-  '/calculator': 'https://ccc.craydl.com/login',
+  '/calculator': 'https://ccc.craydl.com/embed/calculator/4dd972ac5758908cd81b8a0402add136',
   '/builder-intake-form': '/builders.html',
   '/homeowner-intake-form': '/contact.html',
   '/interior-designer-intake-form': '/contact.html',
