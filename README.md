@@ -20,7 +20,7 @@ Static rebuild of the CRAYDL site for easy editing in Cursor. No WordPress, no b
 
 1. **Content** – Edit the HTML files directly. Sections are clearly commented or easy to find by heading.
 2. **Colors / fonts / spacing** – In `css/style.css`, change the `:root` variables (e.g. `--color-accent`, `--font-sans`).
-3. **Links** – External links (meeting landing page, social, YouTube, budget.craydl.com, app.craydl.com) are in the HTML; search for the URL or label to update.
+3. **Links** – External links (meeting landing page, social, YouTube, app.craydl.com) are in the HTML. Calculator links use `/calculator`; if the public share link rotates, update its destination only in `infra/redirects.js`.
 4. **Contact form** – Submissions go to **hello@craydl.com** via [FormSubmit](https://formsubmit.co). On the **first** submission, FormSubmit emails **hello@craydl.com** an activation link—click it to start receiving inquiries. The thank-you message appears on the same page (JS); without JS, users land on `thank-you.html`. Serve the site over **http(s)** (not `file://`) so AJAX works.
 
 ## Running locally
@@ -37,6 +37,7 @@ Then open **http://localhost:3000** in your browser.
 
 - If port 3000 is already in use, stop the other process using it, or run: `npx serve . -l 5000` and open http://localhost:5000.
 - Opening `index.html` directly (file://) may break asset paths; prefer using the local server.
+- The local static server does not run CloudFront Functions, so `/calculator` does not redirect in local previews.
 
 ## Deploying
 
@@ -59,7 +60,7 @@ For clean URLs without `.html` (e.g. `/services` instead of `/services.html`), c
 - Schedule a meeting (HubSpot landing): craydl.com/website
 - Google Calendar scheduling link
 - Newsletter: HubSpot form link
-- Links to budget.craydl.com and app.craydl.com
+- Links to the public budget calculator (`/calculator`) and app.craydl.com
 - YouTube service video link
 
 Replace or add images (logo, project thumbnails, team photo) by adding an `images/` folder and referencing paths in the HTML.
